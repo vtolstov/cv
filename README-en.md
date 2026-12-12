@@ -175,31 +175,43 @@ language-engine work — I wrote a Pine Script v6 compiler and VM from scratch.
   Almaty (Kazakhstan)  
   Head of microservice development, technology development department
 
+  **Leadership and process:**
+  * Planned the bank's OpenShift-based microservice platform for running services and
+    implemented it together with the contractor Jet Infosystems (jet.su); validated the
+    platform and participated in signing the acceptance acts
+  * Interviewed DevOps engineers and Go developers
+  * Trained the bank's Java developers to write microservices on top of micro
+
+  **Technical achievements:**
   * Developed an authentication service
-  * Contributed to planning the OpenShift-based microservice platform architecture
-  * Developed a microservice for automated acquiring enrollment
+  * Developed a microservice for automated acquiring enrolment
   * Developed a microservice for push notifications on card transactions
   * Developed a synchronisation microservice from qpragma (Progress) into Oracle with
     intermediate processing (micro + Kafka)
   * Developed a card-processing microservice (Way4, ISO 8583)
-  * Developed an API gateway microservice (JWT validation, routing to microservices,
-    message auditing into Kafka, asynchronous messaging over WebSocket)
+  * Developed an API gateway microservice: JWT validation, routing to microservices,
+    message auditing into Kafka, asynchronous messaging over WebSocket
   * Modified the micro framework to watch configuration changes (Consul/Vault) and
     reconfigure services at runtime (e.g. log level)
-  * Interviewed DevOps engineers and Go developers
-  * Trained the bank's Java developers to write microservices on top of micro
 
 ### MTS Bank (mtsbank.ru)
   Moscow  
-  Technical lead of the development department (team of 7)
+  Technical lead of the development function (team of 7)
 
-  * Interviewed team leads of the bank's teams; hired Go and Java developers and QA
-    engineers into the bank's teams
+  **Leadership and process:**
+  * Interview team leads of the bank's teams; hire Go and Java developers and QA engineers
+    into the bank's teams
   * Completed Manager's SkillFactor for managers; successfully acted as the department
     head's stand-in and resolved cross-team issues
-  * Completed and passed the SRE certification; actively participate in incident reviews,
-    service optimization, and improving availability and fault tolerance
-  * Author ADRs for architecturally significant changes to service architecture
+  * Completed the SRE training and passed the certification test; actively participate in
+    incident reviews, service optimisation, and improving availability and fault tolerance
+  * Write ADRs for architecturally significant changes to service architecture
+
+  **Technical achievements:**
+  * Built an auto-diagnosis service for Grafana alerts: AI-assisted analysis of tracing
+    data to automatically localise the cause of an incident
+  * Carried out a large-scale rewrite of tests from Java to Python using AI agents
+    (Claude Code, the Superpowers skill)
   * Built a converter service migrating client data from Oracle to PostgreSQL
     (XML → JSON using protobuf, XPath, Go)
   * Developed services and advised on migrating banking processes from Siebel and Oracle
@@ -215,20 +227,34 @@ language-engine work — I wrote a Pine Script v6 compiler and VM from scratch.
 
 ### unistack.org
   Saint Petersburg  
-  Owner, system administrator, lead developer
+  Owner, technical lead, lead developer
 
-  * Forked go-micro (micro) and began actively developing and maintaining it
+  **Leadership and business:**
+  * Handled relationships with customers, investors and internet service providers
+  * Owned the end-to-end architecture of the distributed server management system
+  * Budget planning and fundraising
+
+  **Technical achievements:**
+  * Built a security-hardened microservice-based server management system: secrets in the
+    database are unlocked only by a quorum of unseal keys based on Shamir's Secret
+    Sharing (M-of-N) — no single person can access them alone
+  * Built my own distributed storage system in Go: object and block storage, erasure
+    coding and replication, Raft-based quorum
+  * Designed the platform's network architecture on top of OVN and OpenFlow
+  * Built web consoles for bare-metal servers and virtual machines
+  * Designed the interaction protocols between system components
+  * Designed a cost-efficient managed Kubernetes model: tenant control planes run as pods
+    in a shared management cluster (Kamaji), workers on VMs; our own distributed storage
+    and OVN networking are reused instead of cloud components
+  * Built deployment automation: the control node boots bare-metal servers over PXE
+
+  **Open Source:**
+  * Forked go-micro (micro) and became its official maintainer; actively developing the
+    framework (logger, api, gRPC client/server, Prometheus wrapper, etc.)
+  * Official maintainer of go-ovn (Open vSwitch OVN) alongside engineers from eBay
   * Wrote a generator for the libvirt D-Bus library (Go)
-  * Fixed and improved go-ovn, the Open vSwitch OVN (Open Virtual Network) management
-    library (Go)
-  * Became an official maintainer of the go-ovn repository alongside engineers from eBay
   * Wrote a library for reading Ceph CRUSH map files in json/text/binary form (Go)
-  * Building a server management system on microservices (Go)
   * Revived maintenance of go-rfb, a VNC library (Go)
-  * Bug fixes and improvements to go-micro
-  * Became an official maintainer of go-micro
-  * Improved various go-micro subsystems (logger, api, gRPC client/server, Prometheus
-    wrapper and others)
 
 ### clodo.ru / simplecloud.ru
   Saint Petersburg  
@@ -364,4 +390,4 @@ Exherbo, Slackware, Arch Linux — as well as FreeBSD.
 I prefer to program in Go; I can also work in Ruby, Python, C and PHP.  
 My live product — a MOEX market analytics platform with AI analytics and an API for AI
 agents: https://unistock.cloud  
-GitHub profile with some of my work: https://github.com/unistack-org  
+GitHub profile with some of my work: https://github.com/unistack-org
