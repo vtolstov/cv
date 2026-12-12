@@ -189,10 +189,17 @@ language-engine work — I wrote a Pine Script v6 compiler and VM from scratch.
   * Interviewed DevOps engineers and Go developers
   * Trained the bank's Java developers to write microservices on top of micro
 
-### [xxx]bank.ru
+### MTS Bank (mtsbank.ru)
   Moscow  
-  Microservice development consultant, go-micro (micro) framework
+  Technical lead of the development department (team of 7)
 
+  * Interviewed team leads of the bank's teams; hired Go and Java developers and QA
+    engineers into the bank's teams
+  * Completed Manager's SkillFactor for managers; successfully acted as the department
+    head's stand-in and resolved cross-team issues
+  * Completed and passed the SRE certification; actively participate in incident reviews,
+    service optimization, and improving availability and fault tolerance
+  * Author ADRs for architecturally significant changes to service architecture
   * Built a converter service migrating client data from Oracle to PostgreSQL
     (XML → JSON using protobuf, XPath, Go)
   * Developed services and advised on migrating banking processes from Siebel and Oracle
